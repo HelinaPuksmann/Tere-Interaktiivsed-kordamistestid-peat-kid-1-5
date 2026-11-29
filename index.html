@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="et">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Eesti keel A1 · Kordamisharjutused</title>
+<style>
+:root{color-scheme:light;--ink:#28263a;--muted:#555168;--purple:#55396c;--line:#ddd5e6}
+*{box-sizing:border-box}
+body{margin:0;background:#faf8fd;color:var(--ink);font:1rem/1.6 "Segoe UI",system-ui,sans-serif}
+.wrap{width:min(1050px,calc(100% - 2rem));margin:auto}
+header{border-bottom:1px solid var(--line);background:#fff}
+header .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:.25rem 1rem;padding:.9rem 0}
+.brand{font-weight:750;color:var(--purple)}
+.credit{color:var(--muted);font-size:.9rem}
+.hero{margin:1.6rem 0 1rem;background:#eee3f8;border-radius:1.4rem;padding:clamp(1.3rem,5vw,3.5rem)}
+h1{font-size:clamp(2.4rem,7vw,4.25rem);line-height:1.06;letter-spacing:-.05em;margin:0 0 .65rem}
+.hero p{margin:0;max-width:45ch;font-size:1.12rem}
+ul{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,18rem),1fr));gap:.85rem;list-style:none;margin:0;padding:0}
+li{display:flex;min-width:0}
+.chapter{display:flex;flex-direction:column;width:100%;padding:1.05rem 1.2rem;border:1px solid var(--line);border-radius:1rem;background:var(--tint);color:inherit;text-decoration:none;transition:box-shadow .15s,border-color .15s}
+.chapter:hover{border-color:#89699e;box-shadow:0 .18rem .55rem #50376424}
+.chapter:focus-visible{outline:3px solid #62427b;outline-offset:3px}
+.label{color:var(--purple);font-weight:700;font-size:.9rem}
+.title{font-size:1.35rem;font-weight:750;line-height:1.25;margin:.2rem 0 .45rem}
+.topic{font-size:.95rem;color:var(--muted)}
+footer{margin-top:1.8rem;border-top:1px solid var(--line);padding:1rem 0;color:var(--muted);font-size:.9rem}
+@media(prefers-reduced-motion:reduce){.chapter{transition:none}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><span class="brand">Eesti keel A1</span><span class="credit">Idee ja heli · Helina Puksmann &nbsp; | &nbsp; Teostus · ChatGPT (Codex)</span></div></header>
+<main class="wrap">
+  <section class="hero"><h1>Kordamisharjutused</h1><p>Vali peatükk. Korda sõnavara ja grammatikat ning harjuta lugemist ja kuulamist.</p></section>
+  <nav aria-label="Peatükid">
+    <ul>
+      <li><a class="chapter" style="--tint:#fff0da" href="./A1-1-Hakkame-pihta.html"><span class="label">1. peatükk</span><span class="title">Hakkame pihta!</span><span class="topic">Tervitused, tutvumine ja tegusõna <i>olema</i></span></a></li>
+      <li><a class="chapter" style="--tint:#e5f3eb" href="./A1-2-Palun-ja-aitah.html"><span class="label">2. peatükk</span><span class="title">Palun ja aitäh!</span><span class="topic">Viisakusväljendid ja tegusõnavormid</span></a></li>
+      <li><a class="chapter" id="chapter-three" style="--tint:#eee5f8" href="./Test%204.%203.%20peat%C3%BCkk.html"><span class="label">3. peatükk</span><span class="title">Kas te räägite eesti keelt?</span><span class="topic">Küsisõnad, omadussõnad ning ma- ja da-vorm</span></a></li>
+      <li><a class="chapter" style="--tint:#fbe7ef" href="./A1-4-Minu-nimi-on.html"><span class="label">4. peatükk</span><span class="title">Minu nimi on …</span><span class="topic">Tutvumine, omastav ja mitmus</span></a></li>
+      <li><a class="chapter" style="--tint:#e4effa" href="./A1-5-Mis-kell-on.html"><span class="label">5. peatükk</span><span class="title">Mis kell on?</span><span class="topic">Kellaajad, nädalapäevad ja päevakava</span></a></li>
+    </ul>
+  </nav>
+</main>
+<footer><div class="wrap">Alusmaterjal · Inga Mangus ja Merge Simmul, „Tere! Eesti keele õpik algajatele 0–A1“, ning kursuse „Eesti keel A1“ õppematerjalid.</div></footer>
+<script>
+if (location.protocol === "file:") {
+  document.getElementById("chapter-three").href = "./A1-3-Kas-te-raagite-eesti-keelt.html";
+}
+</script>
+</body>
+</html>
